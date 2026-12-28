@@ -1,0 +1,1650 @@
+{
+  "asOfDateText": "2026-12-22",
+  "holdingsByETF": {
+    "SPY": [
+      {
+        "symbol": "NVDA",
+        "weight": 0.072
+      },
+      {
+        "symbol": "AAPL",
+        "weight": 0.068
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.062
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.04
+      },
+      {
+        "symbol": "META",
+        "weight": 0.028
+      },
+      {
+        "symbol": "AVGO",
+        "weight": 0.025
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.022
+      },
+      {
+        "symbol": "GOOG",
+        "weight": 0.019
+      },
+      {
+        "symbol": "TSLA",
+        "weight": 0.019
+      },
+      {
+        "symbol": "BRK.B",
+        "weight": 0.017
+      },
+      {
+        "symbol": "JPM",
+        "weight": 0.015
+      },
+      {
+        "symbol": "LLY",
+        "weight": 0.015
+      },
+      {
+        "symbol": "V",
+        "weight": 0.012
+      },
+      {
+        "symbol": "XOM",
+        "weight": 0.011
+      },
+      {
+        "symbol": "UNH",
+        "weight": 0.01
+      },
+      {
+        "symbol": "MA",
+        "weight": 0.01
+      },
+      {
+        "symbol": "COST",
+        "weight": 0.01
+      },
+      {
+        "symbol": "WMT",
+        "weight": 0.01
+      },
+      {
+        "symbol": "NFLX",
+        "weight": 0.01
+      },
+      {
+        "symbol": "PG",
+        "weight": 0.008
+      }
+    ],
+    "VOO": [
+      {
+        "symbol": "NVDA",
+        "weight": 0.072
+      },
+      {
+        "symbol": "AAPL",
+        "weight": 0.068
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.062
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.04
+      },
+      {
+        "symbol": "META",
+        "weight": 0.028
+      },
+      {
+        "symbol": "AVGO",
+        "weight": 0.025
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.022
+      },
+      {
+        "symbol": "GOOG",
+        "weight": 0.019
+      },
+      {
+        "symbol": "TSLA",
+        "weight": 0.019
+      },
+      {
+        "symbol": "BRK.B",
+        "weight": 0.017
+      },
+      {
+        "symbol": "JPM",
+        "weight": 0.015
+      },
+      {
+        "symbol": "LLY",
+        "weight": 0.015
+      },
+      {
+        "symbol": "V",
+        "weight": 0.012
+      },
+      {
+        "symbol": "XOM",
+        "weight": 0.011
+      },
+      {
+        "symbol": "UNH",
+        "weight": 0.01
+      },
+      {
+        "symbol": "MA",
+        "weight": 0.01
+      },
+      {
+        "symbol": "COST",
+        "weight": 0.01
+      },
+      {
+        "symbol": "WMT",
+        "weight": 0.01
+      },
+      {
+        "symbol": "NFLX",
+        "weight": 0.01
+      },
+      {
+        "symbol": "PG",
+        "weight": 0.008
+      }
+    ],
+    "IVV": [
+      {
+        "symbol": "NVDA",
+        "weight": 0.072
+      },
+      {
+        "symbol": "AAPL",
+        "weight": 0.068
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.062
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.04
+      },
+      {
+        "symbol": "META",
+        "weight": 0.028
+      },
+      {
+        "symbol": "AVGO",
+        "weight": 0.025
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.022
+      },
+      {
+        "symbol": "GOOG",
+        "weight": 0.019
+      },
+      {
+        "symbol": "TSLA",
+        "weight": 0.019
+      },
+      {
+        "symbol": "BRK.B",
+        "weight": 0.017
+      },
+      {
+        "symbol": "JPM",
+        "weight": 0.015
+      },
+      {
+        "symbol": "LLY",
+        "weight": 0.015
+      },
+      {
+        "symbol": "V",
+        "weight": 0.012
+      },
+      {
+        "symbol": "XOM",
+        "weight": 0.011
+      },
+      {
+        "symbol": "UNH",
+        "weight": 0.01
+      },
+      {
+        "symbol": "MA",
+        "weight": 0.01
+      },
+      {
+        "symbol": "COST",
+        "weight": 0.01
+      },
+      {
+        "symbol": "WMT",
+        "weight": 0.01
+      },
+      {
+        "symbol": "NFLX",
+        "weight": 0.01
+      },
+      {
+        "symbol": "PG",
+        "weight": 0.008
+      }
+    ],
+    "QQQ": [
+      {
+        "symbol": "AAPL",
+        "weight": 0.09
+      },
+      {
+        "symbol": "NVDA",
+        "weight": 0.088
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.082
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.056
+      },
+      {
+        "symbol": "AVGO",
+        "weight": 0.048
+      },
+      {
+        "symbol": "META",
+        "weight": 0.04
+      },
+      {
+        "symbol": "TSLA",
+        "weight": 0.036
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.03
+      },
+      {
+        "symbol": "GOOG",
+        "weight": 0.028
+      },
+      {
+        "symbol": "COST",
+        "weight": 0.026
+      },
+      {
+        "symbol": "NFLX",
+        "weight": 0.025
+      },
+      {
+        "symbol": "PLTR",
+        "weight": 0.02
+      },
+      {
+        "symbol": "TMUS",
+        "weight": 0.019
+      },
+      {
+        "symbol": "CSCO",
+        "weight": 0.017
+      },
+      {
+        "symbol": "LIN",
+        "weight": 0.015
+      },
+      {
+        "symbol": "PEP",
+        "weight": 0.014
+      },
+      {
+        "symbol": "AMD",
+        "weight": 0.014
+      },
+      {
+        "symbol": "TXN",
+        "weight": 0.013
+      },
+      {
+        "symbol": "QCOM",
+        "weight": 0.012
+      },
+      {
+        "symbol": "INTU",
+        "weight": 0.011
+      }
+    ],
+    "QQQM": [
+      {
+        "symbol": "AAPL",
+        "weight": 0.09
+      },
+      {
+        "symbol": "NVDA",
+        "weight": 0.088
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.082
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.056
+      },
+      {
+        "symbol": "AVGO",
+        "weight": 0.048
+      },
+      {
+        "symbol": "META",
+        "weight": 0.04
+      },
+      {
+        "symbol": "TSLA",
+        "weight": 0.036
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.03
+      },
+      {
+        "symbol": "GOOG",
+        "weight": 0.028
+      },
+      {
+        "symbol": "COST",
+        "weight": 0.026
+      },
+      {
+        "symbol": "NFLX",
+        "weight": 0.025
+      },
+      {
+        "symbol": "PLTR",
+        "weight": 0.02
+      },
+      {
+        "symbol": "TMUS",
+        "weight": 0.019
+      },
+      {
+        "symbol": "CSCO",
+        "weight": 0.017
+      },
+      {
+        "symbol": "LIN",
+        "weight": 0.015
+      },
+      {
+        "symbol": "PEP",
+        "weight": 0.014
+      },
+      {
+        "symbol": "AMD",
+        "weight": 0.014
+      },
+      {
+        "symbol": "TXN",
+        "weight": 0.013
+      },
+      {
+        "symbol": "QCOM",
+        "weight": 0.012
+      },
+      {
+        "symbol": "INTU",
+        "weight": 0.011
+      }
+    ],
+    "VTI": [
+      {
+        "symbol": "NVDA",
+        "weight": 0.062
+      },
+      {
+        "symbol": "AAPL",
+        "weight": 0.06
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.055
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.035
+      },
+      {
+        "symbol": "META",
+        "weight": 0.024
+      },
+      {
+        "symbol": "AVGO",
+        "weight": 0.022
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.019
+      },
+      {
+        "symbol": "TSLA",
+        "weight": 0.017
+      },
+      {
+        "symbol": "GOOG",
+        "weight": 0.016
+      },
+      {
+        "symbol": "BRK.B",
+        "weight": 0.015
+      },
+      {
+        "symbol": "JPM",
+        "weight": 0.013
+      },
+      {
+        "symbol": "LLY",
+        "weight": 0.013
+      },
+      {
+        "symbol": "V",
+        "weight": 0.01
+      },
+      {
+        "symbol": "XOM",
+        "weight": 0.01
+      },
+      {
+        "symbol": "UNH",
+        "weight": 0.009
+      },
+      {
+        "symbol": "MA",
+        "weight": 0.009
+      },
+      {
+        "symbol": "COST",
+        "weight": 0.009
+      },
+      {
+        "symbol": "WMT",
+        "weight": 0.008
+      },
+      {
+        "symbol": "NFLX",
+        "weight": 0.008
+      },
+      {
+        "symbol": "PG",
+        "weight": 0.007
+      }
+    ],
+    "SMH": [
+      {
+        "symbol": "NVDA",
+        "weight": 0.205
+      },
+      {
+        "symbol": "TSM",
+        "weight": 0.125
+      },
+      {
+        "symbol": "AVGO",
+        "weight": 0.08
+      },
+      {
+        "symbol": "AMD",
+        "weight": 0.052
+      },
+      {
+        "symbol": "TXN",
+        "weight": 0.048
+      },
+      {
+        "symbol": "ASML",
+        "weight": 0.046
+      },
+      {
+        "symbol": "QCOM",
+        "weight": 0.045
+      },
+      {
+        "symbol": "AMAT",
+        "weight": 0.044
+      },
+      {
+        "symbol": "KLAC",
+        "weight": 0.042
+      },
+      {
+        "symbol": "LRCX",
+        "weight": 0.04
+      },
+      {
+        "symbol": "ADI",
+        "weight": 0.038
+      },
+      {
+        "symbol": "MU",
+        "weight": 0.036
+      },
+      {
+        "symbol": "INTC",
+        "weight": 0.03
+      },
+      {
+        "symbol": "MRVL",
+        "weight": 0.026
+      },
+      {
+        "symbol": "SNPS",
+        "weight": 0.025
+      },
+      {
+        "symbol": "CDNS",
+        "weight": 0.024
+      },
+      {
+        "symbol": "NXPI",
+        "weight": 0.022
+      },
+      {
+        "symbol": "MPWR",
+        "weight": 0.018
+      }
+    ],
+    "SOXX": [
+      {
+        "symbol": "AVGO",
+        "weight": 0.085
+      },
+      {
+        "symbol": "NVDA",
+        "weight": 0.082
+      },
+      {
+        "symbol": "AMD",
+        "weight": 0.075
+      },
+      {
+        "symbol": "QCOM",
+        "weight": 0.068
+      },
+      {
+        "symbol": "TXN",
+        "weight": 0.065
+      },
+      {
+        "symbol": "MU",
+        "weight": 0.052
+      },
+      {
+        "symbol": "ADI",
+        "weight": 0.048
+      },
+      {
+        "symbol": "KLAC",
+        "weight": 0.045
+      },
+      {
+        "symbol": "LRCX",
+        "weight": 0.044
+      },
+      {
+        "symbol": "AMAT",
+        "weight": 0.043
+      },
+      {
+        "symbol": "TSM",
+        "weight": 0.04
+      },
+      {
+        "symbol": "ASML",
+        "weight": 0.038
+      },
+      {
+        "symbol": "MRVL",
+        "weight": 0.034
+      },
+      {
+        "symbol": "NXPI",
+        "weight": 0.032
+      },
+      {
+        "symbol": "MPWR",
+        "weight": 0.028
+      },
+      {
+        "symbol": "INTC",
+        "weight": 0.026
+      },
+      {
+        "symbol": "ON",
+        "weight": 0.022
+      },
+      {
+        "symbol": "MCHP",
+        "weight": 0.021
+      }
+    ],
+    "SOXL": [
+      {
+        "symbol": "AVGO",
+        "weight": 0.085
+      },
+      {
+        "symbol": "NVDA",
+        "weight": 0.082
+      },
+      {
+        "symbol": "AMD",
+        "weight": 0.075
+      },
+      {
+        "symbol": "QCOM",
+        "weight": 0.068
+      },
+      {
+        "symbol": "TXN",
+        "weight": 0.065
+      },
+      {
+        "symbol": "MU",
+        "weight": 0.052
+      },
+      {
+        "symbol": "ADI",
+        "weight": 0.048
+      },
+      {
+        "symbol": "KLAC",
+        "weight": 0.045
+      },
+      {
+        "symbol": "LRCX",
+        "weight": 0.044
+      },
+      {
+        "symbol": "AMAT",
+        "weight": 0.043
+      },
+      {
+        "symbol": "TSM",
+        "weight": 0.04
+      },
+      {
+        "symbol": "ASML",
+        "weight": 0.038
+      },
+      {
+        "symbol": "MRVL",
+        "weight": 0.034
+      },
+      {
+        "symbol": "NXPI",
+        "weight": 0.032
+      },
+      {
+        "symbol": "MPWR",
+        "weight": 0.028
+      },
+      {
+        "symbol": "INTC",
+        "weight": 0.026
+      },
+      {
+        "symbol": "ON",
+        "weight": 0.022
+      },
+      {
+        "symbol": "MCHP",
+        "weight": 0.021
+      }
+    ],
+    "SCHD": [
+      {
+        "symbol": "ABBV",
+        "weight": 0.044
+      },
+      {
+        "symbol": "HD",
+        "weight": 0.043
+      },
+      {
+        "symbol": "CSCO",
+        "weight": 0.042
+      },
+      {
+        "symbol": "BLK",
+        "weight": 0.041
+      },
+      {
+        "symbol": "KO",
+        "weight": 0.041
+      },
+      {
+        "symbol": "PEP",
+        "weight": 0.04
+      },
+      {
+        "symbol": "CVX",
+        "weight": 0.04
+      },
+      {
+        "symbol": "AMGN",
+        "weight": 0.039
+      },
+      {
+        "symbol": "TXN",
+        "weight": 0.039
+      },
+      {
+        "symbol": "VZ",
+        "weight": 0.038
+      },
+      {
+        "symbol": "BMY",
+        "weight": 0.037
+      },
+      {
+        "symbol": "LMT",
+        "weight": 0.036
+      },
+      {
+        "symbol": "UPS",
+        "weight": 0.035
+      },
+      {
+        "symbol": "PFE",
+        "weight": 0.034
+      },
+      {
+        "symbol": "MO",
+        "weight": 0.033
+      },
+      {
+        "symbol": "COP",
+        "weight": 0.03
+      },
+      {
+        "symbol": "EOG",
+        "weight": 0.028
+      },
+      {
+        "symbol": "FAST",
+        "weight": 0.024
+      }
+    ],
+    "XLK": [
+      {
+        "symbol": "AAPL",
+        "weight": 0.145
+      },
+      {
+        "symbol": "NVDA",
+        "weight": 0.142
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.135
+      },
+      {
+        "symbol": "AVGO",
+        "weight": 0.058
+      },
+      {
+        "symbol": "CRM",
+        "weight": 0.036
+      },
+      {
+        "symbol": "ORCL",
+        "weight": 0.035
+      },
+      {
+        "symbol": "CSCO",
+        "weight": 0.031
+      },
+      {
+        "symbol": "ACN",
+        "weight": 0.028
+      },
+      {
+        "symbol": "PLTR",
+        "weight": 0.027
+      },
+      {
+        "symbol": "IBM",
+        "weight": 0.026
+      },
+      {
+        "symbol": "AMD",
+        "weight": 0.025
+      },
+      {
+        "symbol": "ADBE",
+        "weight": 0.024
+      },
+      {
+        "symbol": "TXN",
+        "weight": 0.022
+      },
+      {
+        "symbol": "QCOM",
+        "weight": 0.022
+      },
+      {
+        "symbol": "INTU",
+        "weight": 0.021
+      },
+      {
+        "symbol": "NOW",
+        "weight": 0.021
+      },
+      {
+        "symbol": "AMAT",
+        "weight": 0.018
+      },
+      {
+        "symbol": "PANW",
+        "weight": 0.016
+      }
+    ],
+    "XLC": [
+      {
+        "symbol": "META",
+        "weight": 0.215
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.115
+      },
+      {
+        "symbol": "GOOG",
+        "weight": 0.098
+      },
+      {
+        "symbol": "NFLX",
+        "weight": 0.068
+      },
+      {
+        "symbol": "TMUS",
+        "weight": 0.055
+      },
+      {
+        "symbol": "DIS",
+        "weight": 0.05
+      },
+      {
+        "symbol": "VZ",
+        "weight": 0.046
+      },
+      {
+        "symbol": "T",
+        "weight": 0.045
+      },
+      {
+        "symbol": "CMCSA",
+        "weight": 0.044
+      },
+      {
+        "symbol": "EA",
+        "weight": 0.04
+      },
+      {
+        "symbol": "TTWO",
+        "weight": 0.038
+      },
+      {
+        "symbol": "CHTR",
+        "weight": 0.032
+      },
+      {
+        "symbol": "LYV",
+        "weight": 0.028
+      },
+      {
+        "symbol": "WBD",
+        "weight": 0.024
+      },
+      {
+        "symbol": "OMC",
+        "weight": 0.022
+      },
+      {
+        "symbol": "FOXA",
+        "weight": 0.018
+      }
+    ],
+    "XLF": [
+      {
+        "symbol": "BRK.B",
+        "weight": 0.128
+      },
+      {
+        "symbol": "JPM",
+        "weight": 0.105
+      },
+      {
+        "symbol": "V",
+        "weight": 0.08
+      },
+      {
+        "symbol": "MA",
+        "weight": 0.068
+      },
+      {
+        "symbol": "BAC",
+        "weight": 0.046
+      },
+      {
+        "symbol": "WFC",
+        "weight": 0.039
+      },
+      {
+        "symbol": "GS",
+        "weight": 0.032
+      },
+      {
+        "symbol": "MS",
+        "weight": 0.028
+      },
+      {
+        "symbol": "SPGI",
+        "weight": 0.026
+      },
+      {
+        "symbol": "AXP",
+        "weight": 0.025
+      },
+      {
+        "symbol": "BLK",
+        "weight": 0.024
+      },
+      {
+        "symbol": "C",
+        "weight": 0.023
+      },
+      {
+        "symbol": "SCHW",
+        "weight": 0.022
+      },
+      {
+        "symbol": "PGR",
+        "weight": 0.021
+      },
+      {
+        "symbol": "BX",
+        "weight": 0.02
+      },
+      {
+        "symbol": "CB",
+        "weight": 0.018
+      },
+      {
+        "symbol": "MMC",
+        "weight": 0.017
+      },
+      {
+        "symbol": "ICE",
+        "weight": 0.015
+      }
+    ],
+    "XLV": [
+      {
+        "symbol": "LLY",
+        "weight": 0.125
+      },
+      {
+        "symbol": "UNH",
+        "weight": 0.092
+      },
+      {
+        "symbol": "JNJ",
+        "weight": 0.072
+      },
+      {
+        "symbol": "ABBV",
+        "weight": 0.066
+      },
+      {
+        "symbol": "MRK",
+        "weight": 0.05
+      },
+      {
+        "symbol": "TMO",
+        "weight": 0.044
+      },
+      {
+        "symbol": "ABT",
+        "weight": 0.042
+      },
+      {
+        "symbol": "ISRG",
+        "weight": 0.038
+      },
+      {
+        "symbol": "AMGN",
+        "weight": 0.034
+      },
+      {
+        "symbol": "DHR",
+        "weight": 0.033
+      },
+      {
+        "symbol": "PFE",
+        "weight": 0.031
+      },
+      {
+        "symbol": "BSX",
+        "weight": 0.03
+      },
+      {
+        "symbol": "SYK",
+        "weight": 0.028
+      },
+      {
+        "symbol": "VRTX",
+        "weight": 0.026
+      },
+      {
+        "symbol": "GILD",
+        "weight": 0.025
+      },
+      {
+        "symbol": "BMY",
+        "weight": 0.022
+      },
+      {
+        "symbol": "MDT",
+        "weight": 0.021
+      },
+      {
+        "symbol": "ELV",
+        "weight": 0.02
+      }
+    ],
+    "XLY": [
+      {
+        "symbol": "AMZN",
+        "weight": 0.228
+      },
+      {
+        "symbol": "TSLA",
+        "weight": 0.155
+      },
+      {
+        "symbol": "HD",
+        "weight": 0.088
+      },
+      {
+        "symbol": "MCD",
+        "weight": 0.048
+      },
+      {
+        "symbol": "BKNG",
+        "weight": 0.042
+      },
+      {
+        "symbol": "LOW",
+        "weight": 0.038
+      },
+      {
+        "symbol": "TJX",
+        "weight": 0.035
+      },
+      {
+        "symbol": "SBUX",
+        "weight": 0.028
+      },
+      {
+        "symbol": "NKE",
+        "weight": 0.024
+      },
+      {
+        "symbol": "CMG",
+        "weight": 0.022
+      },
+      {
+        "symbol": "ORLY",
+        "weight": 0.021
+      },
+      {
+        "symbol": "MAR",
+        "weight": 0.02
+      },
+      {
+        "symbol": "GM",
+        "weight": 0.018
+      },
+      {
+        "symbol": "AZO",
+        "weight": 0.017
+      },
+      {
+        "symbol": "HLT",
+        "weight": 0.017
+      },
+      {
+        "symbol": "RCL",
+        "weight": 0.016
+      },
+      {
+        "symbol": "ROST",
+        "weight": 0.015
+      }
+    ],
+    "XLP": [
+      {
+        "symbol": "COST",
+        "weight": 0.105
+      },
+      {
+        "symbol": "PG",
+        "weight": 0.102
+      },
+      {
+        "symbol": "WMT",
+        "weight": 0.098
+      },
+      {
+        "symbol": "KO",
+        "weight": 0.088
+      },
+      {
+        "symbol": "PEP",
+        "weight": 0.078
+      },
+      {
+        "symbol": "PM",
+        "weight": 0.062
+      },
+      {
+        "symbol": "MDLZ",
+        "weight": 0.044
+      },
+      {
+        "symbol": "CL",
+        "weight": 0.04
+      },
+      {
+        "symbol": "MO",
+        "weight": 0.038
+      },
+      {
+        "symbol": "TGT",
+        "weight": 0.035
+      },
+      {
+        "symbol": "KR",
+        "weight": 0.03
+      },
+      {
+        "symbol": "KMB",
+        "weight": 0.028
+      },
+      {
+        "symbol": "KVUE",
+        "weight": 0.026
+      },
+      {
+        "symbol": "SYY",
+        "weight": 0.025
+      },
+      {
+        "symbol": "GIS",
+        "weight": 0.024
+      },
+      {
+        "symbol": "STZ",
+        "weight": 0.022
+      },
+      {
+        "symbol": "MNST",
+        "weight": 0.021
+      }
+    ],
+    "XLE": [
+      {
+        "symbol": "XOM",
+        "weight": 0.225
+      },
+      {
+        "symbol": "CVX",
+        "weight": 0.16
+      },
+      {
+        "symbol": "COP",
+        "weight": 0.075
+      },
+      {
+        "symbol": "EOG",
+        "weight": 0.05
+      },
+      {
+        "symbol": "WMB",
+        "weight": 0.048
+      },
+      {
+        "symbol": "SLB",
+        "weight": 0.046
+      },
+      {
+        "symbol": "OKE",
+        "weight": 0.044
+      },
+      {
+        "symbol": "KMI",
+        "weight": 0.042
+      },
+      {
+        "symbol": "PSX",
+        "weight": 0.04
+      },
+      {
+        "symbol": "MPC",
+        "weight": 0.038
+      },
+      {
+        "symbol": "VLO",
+        "weight": 0.036
+      },
+      {
+        "symbol": "BKR",
+        "weight": 0.034
+      },
+      {
+        "symbol": "TRGP",
+        "weight": 0.032
+      },
+      {
+        "symbol": "FANG",
+        "weight": 0.03
+      },
+      {
+        "symbol": "HES",
+        "weight": 0.028
+      },
+      {
+        "symbol": "OXY",
+        "weight": 0.025
+      }
+    ],
+    "XLI": [
+      {
+        "symbol": "GE",
+        "weight": 0.055
+      },
+      {
+        "symbol": "CAT",
+        "weight": 0.048
+      },
+      {
+        "symbol": "RTX",
+        "weight": 0.045
+      },
+      {
+        "symbol": "UBER",
+        "weight": 0.042
+      },
+      {
+        "symbol": "UNP",
+        "weight": 0.04
+      },
+      {
+        "symbol": "HON",
+        "weight": 0.038
+      },
+      {
+        "symbol": "ETN",
+        "weight": 0.036
+      },
+      {
+        "symbol": "ADP",
+        "weight": 0.034
+      },
+      {
+        "symbol": "DE",
+        "weight": 0.032
+      },
+      {
+        "symbol": "LMT",
+        "weight": 0.03
+      },
+      {
+        "symbol": "BA",
+        "weight": 0.029
+      },
+      {
+        "symbol": "UPS",
+        "weight": 0.028
+      },
+      {
+        "symbol": "TT",
+        "weight": 0.025
+      },
+      {
+        "symbol": "PH",
+        "weight": 0.024
+      },
+      {
+        "symbol": "WM",
+        "weight": 0.023
+      },
+      {
+        "symbol": "GD",
+        "weight": 0.022
+      },
+      {
+        "symbol": "CSX",
+        "weight": 0.021
+      },
+      {
+        "symbol": "NOC",
+        "weight": 0.02
+      }
+    ],
+    "XLB": [
+      {
+        "symbol": "LIN",
+        "weight": 0.185
+      },
+      {
+        "symbol": "SHW",
+        "weight": 0.088
+      },
+      {
+        "symbol": "ECL",
+        "weight": 0.068
+      },
+      {
+        "symbol": "APD",
+        "weight": 0.065
+      },
+      {
+        "symbol": "FCX",
+        "weight": 0.06
+      },
+      {
+        "symbol": "NEM",
+        "weight": 0.055
+      },
+      {
+        "symbol": "CTVA",
+        "weight": 0.046
+      },
+      {
+        "symbol": "VMC",
+        "weight": 0.04
+      },
+      {
+        "symbol": "MLM",
+        "weight": 0.038
+      },
+      {
+        "symbol": "DD",
+        "weight": 0.036
+      },
+      {
+        "symbol": "NUE",
+        "weight": 0.035
+      },
+      {
+        "symbol": "DOW",
+        "weight": 0.034
+      },
+      {
+        "symbol": "PPG",
+        "weight": 0.033
+      },
+      {
+        "symbol": "IFF",
+        "weight": 0.028
+      },
+      {
+        "symbol": "LYB",
+        "weight": 0.026
+      },
+      {
+        "symbol": "STLD",
+        "weight": 0.024
+      }
+    ],
+    "XLU": [
+      {
+        "symbol": "NEE",
+        "weight": 0.135
+      },
+      {
+        "symbol": "SO",
+        "weight": 0.08
+      },
+      {
+        "symbol": "DUK",
+        "weight": 0.075
+      },
+      {
+        "symbol": "CEG",
+        "weight": 0.065
+      },
+      {
+        "symbol": "SRE",
+        "weight": 0.048
+      },
+      {
+        "symbol": "AEP",
+        "weight": 0.046
+      },
+      {
+        "symbol": "D",
+        "weight": 0.044
+      },
+      {
+        "symbol": "VST",
+        "weight": 0.042
+      },
+      {
+        "symbol": "PEG",
+        "weight": 0.04
+      },
+      {
+        "symbol": "PCG",
+        "weight": 0.038
+      },
+      {
+        "symbol": "EXC",
+        "weight": 0.037
+      },
+      {
+        "symbol": "XEL",
+        "weight": 0.035
+      },
+      {
+        "symbol": "ED",
+        "weight": 0.032
+      },
+      {
+        "symbol": "WEC",
+        "weight": 0.03
+      },
+      {
+        "symbol": "AWK",
+        "weight": 0.028
+      },
+      {
+        "symbol": "DTE",
+        "weight": 0.026
+      },
+      {
+        "symbol": "ETR",
+        "weight": 0.025
+      }
+    ],
+    "XLRE": [
+      {
+        "symbol": "PLD",
+        "weight": 0.105
+      },
+      {
+        "symbol": "AMT",
+        "weight": 0.095
+      },
+      {
+        "symbol": "EQIX",
+        "weight": 0.088
+      },
+      {
+        "symbol": "WELL",
+        "weight": 0.078
+      },
+      {
+        "symbol": "DLR",
+        "weight": 0.058
+      },
+      {
+        "symbol": "SPG",
+        "weight": 0.056
+      },
+      {
+        "symbol": "O",
+        "weight": 0.054
+      },
+      {
+        "symbol": "PSA",
+        "weight": 0.05
+      },
+      {
+        "symbol": "CCI",
+        "weight": 0.046
+      },
+      {
+        "symbol": "CBRE",
+        "weight": 0.042
+      },
+      {
+        "symbol": "EXR",
+        "weight": 0.036
+      },
+      {
+        "symbol": "VICI",
+        "weight": 0.034
+      },
+      {
+        "symbol": "AVB",
+        "weight": 0.032
+      },
+      {
+        "symbol": "IRM",
+        "weight": 0.03
+      },
+      {
+        "symbol": "EQR",
+        "weight": 0.028
+      },
+      {
+        "symbol": "SBAC",
+        "weight": 0.026
+      },
+      {
+        "symbol": "WY",
+        "weight": 0.024
+      }
+    ],
+    "TQQQ": [
+      {
+        "symbol": "AAPL",
+        "weight": 0.09
+      },
+      {
+        "symbol": "NVDA",
+        "weight": 0.088
+      },
+      {
+        "symbol": "MSFT",
+        "weight": 0.082
+      },
+      {
+        "symbol": "AMZN",
+        "weight": 0.056
+      },
+      {
+        "symbol": "AVGO",
+        "weight": 0.048
+      },
+      {
+        "symbol": "META",
+        "weight": 0.04
+      },
+      {
+        "symbol": "TSLA",
+        "weight": 0.036
+      },
+      {
+        "symbol": "GOOGL",
+        "weight": 0.03
+      },
+      {
+        "symbol": "GOOG",
+        "weight": 0.028
+      },
+      {
+        "symbol": "COST",
+        "weight": 0.026
+      },
+      {
+        "symbol": "NFLX",
+        "weight": 0.025
+      },
+      {
+        "symbol": "PLTR",
+        "weight": 0.02
+      },
+      {
+        "symbol": "TMUS",
+        "weight": 0.019
+      },
+      {
+        "symbol": "CSCO",
+        "weight": 0.017
+      },
+      {
+        "symbol": "LIN",
+        "weight": 0.015
+      },
+      {
+        "symbol": "PEP",
+        "weight": 0.014
+      },
+      {
+        "symbol": "AMD",
+        "weight": 0.014
+      },
+      {
+        "symbol": "TXN",
+        "weight": 0.013
+      },
+      {
+        "symbol": "QCOM",
+        "weight": 0.012
+      },
+      {
+        "symbol": "INTU",
+        "weight": 0.011
+      }
+    ]
+  },
+  "source": "remote"
+}
