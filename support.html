@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-title-en="Support — Weektrail" data-title-zh="支持 — Weektrail">Support — Weektrail</title>
+<meta name="description" content="Weektrail support and FAQ: importing statements, ETF look-through, benchmark prices, and deleting local data.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<style>html[lang="zh-Hans"] .en{display:none}html:not([lang="zh-Hans"]) .zh{display:none}</style>
+<script src="assets/site.js"></script>
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/icon-256.png" alt="" width="36" height="36"><span>Weektrail</span></a>
+    <nav class="site" aria-label="Site">
+      <a href="index.html"><span class="en">Home</span><span class="zh">首页</span></a>
+      <a href="privacy.html"><span class="en">Privacy</span><span class="zh">隐私政策</span></a>
+      <a href="support.html" aria-current="page"><span class="en">Support</span><span class="zh">支持</span></a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language / 语言">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="zh" aria-pressed="false">中文</button>
+    </div>
+  </div>
+</header>
+<main class="wrap prose">
+  <h1><span class="en">Support &amp; FAQ</span><span class="zh">支持与常见问题</span></h1>
+  <p class="lead"><span class="en">Need help with Weektrail? Read the answers below or email us at <a href="mailto:tientongfee-ej2ppw@mail.grokbot.com">tientongfee-ej2ppw@mail.grokbot.com</a>.</span><span class="zh">使用 Weektrail 遇到问题？请先查看下面的解答，或发邮件至 <a href="mailto:tientongfee-ej2ppw@mail.grokbot.com">tientongfee-ej2ppw@mail.grokbot.com</a>。</span></p>
+  <p class="note"><span class="en">For your privacy, please do not attach statements or include account numbers in support emails. A description of the problem, the app version (Settings → About) and your iOS version is enough.</span><span class="zh">为保护你的隐私，请不要在支持邮件中附上结单或写出账号。描述问题、App 版本（设置 → 关于）和 iOS 版本即可。</span></p>
+
+  <h2><span class="en">Importing statements</span><span class="zh">导入结单</span></h2>
+  <details>
+    <summary><span class="en">Which files can I import?</span><span class="zh">可以导入哪些文件？</span></summary>
+    <p><span class="en">Weektrail imports Tiger Brokers Activity Statement CSV files, either weekly or yearly. Save the CSV to the Files app (for example in Downloads or On My iPhone), then use the import button in Weektrail and pick one or more files.</span><span class="zh">Weektrail 导入 Tiger Brokers 的 Activity Statement CSV 结单，周结单或年结单均可。先把 CSV 存到「文件」App（例如「下载」或「我的 iPhone」），再在 Weektrail 中点导入按钮，选择一份或多份文件。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">How are statements organized?</span><span class="zh">结单如何归档？</span></summary>
+    <p><span class="en">Weekly statements are filed by ISO week (weeks start on Monday). If one CSV contains several statements, they are split automatically. Importing the same period again follows the app's replacement rules, so records are not counted twice.</span><span class="zh">周结单按 ISO 周归档（每周从周一开始）。一个 CSV 里如果包含多份结单，会自动拆开。再次导入同一期间时按 App 的替换规则处理，记录不会重复计算。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">An import failed. What should I check?</span><span class="zh">导入失败了，应该检查什么？</span></summary>
+    <p><span class="en">Make sure the file is the original CSV export, not a PDF or spreadsheet converted by hand, and that it has not been edited. If the import still fails, the whole import is rolled back and nothing is saved; contact us with the error message shown.</span><span class="zh">请确认文件是原始导出的 CSV，而不是 PDF 或手工转换的表格，并且没有被编辑过。如果仍然失败，整次导入会回滚，不会保存任何内容；请把显示的错误信息发给我们。</span></p>
+  </details>
+
+  <h2><span class="en">ETF look-through</span><span class="zh">ETF 穿透</span></h2>
+  <details>
+    <summary><span class="en">What is ETF look-through?</span><span class="zh">什么是 ETF 穿透？</span></summary>
+    <p><span class="en">Risk Overview can split each ETF into its largest underlying holdings, using a table of approximate constituent weights, and add that indirect exposure to any shares of the same company you hold directly. Leveraged ETFs are looked through at their actual market value (1×), not at their leveraged exposure.</span><span class="zh">风控视角可以用近似的成分权重表，把每只 ETF 拆成其主要成分股，并把这部分间接敞口与你直接持有的同一家公司股票合并。杠杆 ETF 按其实际市值（1 倍）穿透，不按杠杆后的敞口计算。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">Why is an ETF listed as missing weights?</span><span class="zh">为什么某只 ETF 显示缺少权重？</span></summary>
+    <p><span class="en">Only ETFs in the built-in or refreshed weights table can be looked through. ETFs without weights are listed openly so you know their indirect exposure is not included.</span><span class="zh">只有内置或刷新后的权重表中包含的 ETF 才能穿透。没有权重的 ETF 会明确列出，让你知道它们的间接敞口未计入。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">How do I refresh ETF weights?</span><span class="zh">如何刷新 ETF 权重？</span></summary>
+    <p><span class="en">In Risk Overview, tap Refresh next to the weights date. The app downloads the public <a href="weights-v1.json">weights-v1.json</a> file. If the download fails or the file is invalid, the existing weights are kept.</span><span class="zh">在风控视角中，点权重日期旁的「刷新权重」。App 会下载公开的 <a href="weights-v1.json">weights-v1.json</a> 文件。如果下载失败或文件无效，会继续使用原有权重。</span></p>
+  </details>
+
+  <h2><span class="en">Benchmark prices (SPY / QQQ)</span><span class="zh">基准价格（SPY / QQQ）</span></h2>
+  <details>
+    <summary><span class="en">Where do I get SPY and QQQ prices?</span><span class="zh">在哪里获取 SPY 和 QQQ 价格？</span></summary>
+    <p><span class="en">You can download the daily files published here: <a href="benchmarks/spy.csv">benchmarks/spy.csv</a> and <a href="benchmarks/qqq.csv">benchmarks/qqq.csv</a>. They use the columns <code>Date,Open,High,Low,Close,Volume</code> with dates as YYYY-MM-DD and unadjusted closes, so comparisons are price returns excluding dividends. Other daily CSVs with a Date and a Close column (and optionally Adj Close) also work.</span><span class="zh">你可以下载这里发布的日线文件：<a href="benchmarks/spy.csv">benchmarks/spy.csv</a> 和 <a href="benchmarks/qqq.csv">benchmarks/qqq.csv</a>。它们的列为 <code>Date,Open,High,Low,Close,Volume</code>，日期格式为 YYYY-MM-DD，收盘价未做复权，因此对比结果是不含股息的价格回报。其他含 Date 和 Close 列（可选 Adj Close）的日线 CSV 也可以使用。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">How do I import or refresh benchmark prices?</span><span class="zh">如何导入或更新基准价格？</span></summary>
+    <p><span class="en">Open Settings → Benchmark Prices, or use the + menu, and import the SPY or QQQ CSV. Importing again replaces that symbol's prices. If a version of the app offers automatic benchmark updates, it only downloads these public price files.</span><span class="zh">打开「设置 → 基准价格」，或使用「+」菜单，导入 SPY 或 QQQ 的 CSV。再次导入会替换该代码的价格。如果某个版本提供基准自动更新，它也只会下载这些公开价格文件。</span></p>
+  </details>
+
+  <h2><span class="en">Backup and reset</span><span class="zh">备份与重置</span></h2>
+  <details>
+    <summary><span class="en">Is my data backed up?</span><span class="zh">我的数据有备份吗？</span></summary>
+    <p><span class="en">Weektrail stores everything locally and has no cloud sync. Keep the statement CSV files you exported from your broker; you can import them again if needed. Your iPhone's own device backup may also include app data, depending on your backup settings.</span><span class="zh">Weektrail 的所有数据都存在本地，没有云同步。请保留你从券商导出的结单 CSV 文件，需要时可以重新导入。根据你的备份设置，iPhone 自身的设备备份也可能包含 App 数据。</span></p>
+  </details>
+  <details>
+    <summary><span class="en">How do I reset the app?</span><span class="zh">如何重置 App？</span></summary>
+    <p><span class="en">Go to Settings → Data → "Delete All Imported Data". You are asked to confirm twice. This deletes imported batches, statement records, debit-card flows, and the tiers and ETF tags you set, and restores the default ETF list. Your language and debit-card settings are kept. Benchmark prices are not deleted by this action; delete them separately in Settings → Benchmark Prices.</span><span class="zh">前往「设置 → 数据 → 删除全部导入数据」，需要确认两次。这会删除导入批次、结单记录、借记卡流水，以及你标注的分级和 ETF 标记，并恢复默认 ETF 名单。语言和借记卡设置会保留。此操作不会删除基准价格；请在「设置 → 基准价格」中单独删除。</span></p>
+  </details>
+
+  <h2><span class="en">Language</span><span class="zh">语言</span></h2>
+  <details>
+    <summary><span class="en">How do I switch between English and Simplified Chinese?</span><span class="zh">如何切换 English 和简体中文？</span></summary>
+    <p><span class="en">In the app, open Settings → Language and choose 简体中文, English or follow the system. The change applies immediately.</span><span class="zh">在 App 中打开「设置 → 语言」，选择简体中文、English 或跟随系统，立即生效。</span></p>
+  </details>
+
+  <h2><span class="en">Contact</span><span class="zh">联系我们</span></h2>
+  <p><span class="en">Email: <a href="mailto:tientongfee-ej2ppw@mail.grokbot.com">tientongfee-ej2ppw@mail.grokbot.com</a></span><span class="zh">邮箱：<a href="mailto:tientongfee-ej2ppw@mail.grokbot.com">tientongfee-ej2ppw@mail.grokbot.com</a></span></p>
+  <p><a href="privacy.html"><span class="en">Read the Privacy Policy</span><span class="zh">查看隐私政策</span></a></p>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Weektrail</span>
+    <a href="privacy.html"><span class="en">Privacy Policy</span><span class="zh">隐私政策</span></a>
+    <a href="support.html"><span class="en">Support</span><span class="zh">支持</span></a>
+    <a href="mailto:tientongfee-ej2ppw@mail.grokbot.com">tientongfee-ej2ppw@mail.grokbot.com</a>
+  </div>
+</footer>
+</body>
+</html>
